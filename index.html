@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TwiXt Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-panel" class="panel">
+        <pre id="ascii-title">
+ ███████████                  ███              ███████████
+░█░░░███░░░█                 ░░░              ░█░░░███░░░█
+░   ░███  ░  █████ ███ █████ ████  █████ █████░   ░███  ░ 
+    ░███    ░░███ ░███░░███ ░░███ ░░███ ░░███     ░███    
+    ░███     ░███ ░███ ░███  ░███  ░░░█████░      ░███    
+    ░███     ░░███████████   ░███   ███░░░███     ░███    
+    █████     ░░████░████    █████ █████ █████    █████   
+   ░░░░░       ░░░░ ░░░░    ░░░░░ ░░░░░ ░░░░░    ░░░░░    
+        </pre>
+
+        <div id="setup-screen" class="screen">
+            <h2>Select Board Size</h2>
+            <div class="button-group">
+                <button onclick="startGame(12)">12 x 12</button>
+                <button onclick="startGame(24)">24 x 24</button>
+            </div>
+        </div>
+
+        <div id="game-screen" class="screen hidden">
+            <div id="board-container">
+                <svg id="game-board"></svg>
+            </div>
+            <button id="new-game-btn" onclick="resetGame()">New Game</button>
+        </div>
+    </div>
+
+    <audio id="win-sound" src="https://assets.mixkit.co/active_storage/sfx/2013/2013-preview.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
