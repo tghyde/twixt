@@ -1,4 +1,4 @@
-# TwiXt Game - Version 2
+# TwixT
 
 A local two-player board game played on a grid, implemented with HTML, CSS, and JavaScript.
 
